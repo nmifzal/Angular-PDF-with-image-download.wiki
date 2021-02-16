@@ -1,1 +1,1 @@
-by @nmifzal
+by Nashid Mifzal
